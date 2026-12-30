@@ -1,0 +1,29 @@
+aid: fairvenue-xyz
+name: FairVenue
+description: 'FairVenue is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/fairvenue-xyz/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-30'
+modified: '2026-12-30'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://fairvenue.xyz/
+- type: Documentation
+  url: https://fairvenue.xyz/agents/exchange-api
+x-submission-notes: 'OWNER SUBMISSION. TESTNET crypto order book for trading bots (Arbitrum Sepolia, mock
+  USDC): say testnet clearly. Public BTCUSDC order book read, no key. https://fairvenue.xyz/llms.txt,
+  https://github.com/FairVenue/fairvenue-agent-kit.'
+x-submission-probe: 'probed 2026-12-30: docs and llms.txt 200; no openapi.json'
